@@ -123,7 +123,7 @@ AnimationClip:
       m_Curve:
       - serializedVersion: 3
         time: 0
-        value: {x: 53.639, y: -84.68, z: 4.289}
+        value: {x: 170.784, y: -91.95999, z: -50.197998}
         inSlope: {x: 0, y: 0, z: 0}
         outSlope: {x: 0, y: 0, z: 0}
         tangentMode: 0
@@ -132,7 +132,7 @@ AnimationClip:
         outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
       - serializedVersion: 3
         time: 0.16666667
-        value: {x: 53.639, y: -84.68, z: 23.626}
+        value: {x: 170.582, y: -90.229004, z: -39.53302}
         inSlope: {x: 0, y: 0, z: 0}
         outSlope: {x: 0, y: 0, z: 0}
         tangentMode: 0
@@ -141,16 +141,16 @@ AnimationClip:
         outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
       - serializedVersion: 3
         time: 0.33333334
-        value: {x: 53.639, y: -84.68, z: 4.289}
-        inSlope: {x: 0, y: 0, z: -191.64302}
-        outSlope: {x: 0, y: 0, z: -191.64302}
+        value: {x: 170.784, y: -91.95999, z: -50.197998}
+        inSlope: {x: 1.5000001, y: -8.457002, z: -52.670933}
+        outSlope: {x: 1.5000001, y: -8.457002, z: -52.670933}
         tangentMode: 0
         weightedMode: 0
         inWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
         outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
       - serializedVersion: 3
         time: 0.5
-        value: {x: 53.639, y: -84.68, z: -40.255}
+        value: {x: 171.082, y: -93.048004, z: -57.089996}
         inSlope: {x: 0, y: 0, z: 0}
         outSlope: {x: 0, y: 0, z: 0}
         tangentMode: 0
@@ -159,7 +159,7 @@ AnimationClip:
         outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
       - serializedVersion: 3
         time: 0.6666667
-        value: {x: 53.639, y: -84.68, z: 4.289}
+        value: {x: 170.784, y: -91.95999, z: -50.197998}
         inSlope: {x: 0, y: 0, z: 0}
         outSlope: {x: 0, y: 0, z: 0}
         tangentMode: 0
@@ -169,13 +169,13 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: Armature/Spine_1/Spine_2/Spine_2.001/Shoulder.L.001/Upper Arm.L
+    path: Armature/Spine_1/Spine_2/Spine_2.001/Arms/Camera/Upper Arm_2.L
   - curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
         time: 0
-        value: {x: 50.409, y: 83.422, z: -5.078}
+        value: {x: 18.843, y: 2.226, z: -34.677}
         inSlope: {x: 0, y: 0, z: 0}
         outSlope: {x: 0, y: 0, z: 0}
         tangentMode: 0
@@ -183,26 +183,8 @@ AnimationClip:
         inWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
         outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
       - serializedVersion: 3
-        time: 0.16666667
-        value: {x: 49.367, y: 83.563, z: 32.906}
-        inSlope: {x: -12.503998, y: 1.6920776, z: 0}
-        outSlope: {x: -12.503998, y: 1.6920776, z: 0}
-        tangentMode: 0
-        weightedMode: 0
-        inWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
-        outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
-      - serializedVersion: 3
         time: 0.33333334
-        value: {x: 37.477, y: 84.722, z: -3.217}
-        inSlope: {x: -57.369007, y: 4.766991, z: -200.43001}
-        outSlope: {x: -57.369007, y: 4.766991, z: -200.43001}
-        tangentMode: 0
-        weightedMode: 0
-        inWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
-        outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
-      - serializedVersion: 3
-        time: 0.5
-        value: {x: 30.244, y: 85.152, z: -33.904}
+        value: {x: 18.843, y: 2.226, z: -34.677}
         inSlope: {x: 0, y: 0, z: 0}
         outSlope: {x: 0, y: 0, z: 0}
         tangentMode: 0
@@ -211,7 +193,7 @@ AnimationClip:
         outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
       - serializedVersion: 3
         time: 0.6666667
-        value: {x: 50.409, y: 83.422, z: -5.078}
+        value: {x: 18.843, y: 2.226, z: -34.677}
         inSlope: {x: 0, y: 0, z: 0}
         outSlope: {x: 0, y: 0, z: 0}
         tangentMode: 0
@@ -221,7 +203,59 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: Armature/Spine_1/Spine_2/Spine_2.001/Shoulder.R.001/Upper Arm.R
+    path: Armature/Spine_1/Spine_2/Spine_2.001/Arms/Camera/Upper Arm_2.L/Forearm.L
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: {x: 7.042, y: -62.792, z: -141.892}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
+        outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
+      - serializedVersion: 3
+        time: 0.16666667
+        value: {x: 3.092, y: -62.12, z: -134.3}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
+        outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
+      - serializedVersion: 3
+        time: 0.33333334
+        value: {x: 7.042, y: -62.792, z: -141.892}
+        inSlope: {x: 22.83, y: -5.433003, z: -44.894993}
+        outSlope: {x: 22.83, y: -5.433003, z: -44.894993}
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
+        outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
+      - serializedVersion: 3
+        time: 0.5
+        value: {x: 10.702, y: -63.931, z: -149.265}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
+        outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
+      - serializedVersion: 3
+        time: 0.6666667
+        value: {x: 7.042, y: -62.792, z: -141.892}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
+        outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    path: Armature/Spine_1/Spine_2/Spine_2.001/Arms/Camera/Upper Arm_2.R
   m_PositionCurves:
   - curve:
       serializedVersion: 2
@@ -332,16 +366,7 @@ AnimationClip:
       m_Curve:
       - serializedVersion: 3
         time: 0
-        value: {x: 0.00007548185, y: 0.32942984, z: 0.0000020803245}
-        inSlope: {x: 0, y: 0, z: 0}
-        outSlope: {x: 0, y: 0, z: 0}
-        tangentMode: 0
-        weightedMode: 0
-        inWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
-        outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
-      - serializedVersion: 3
-        time: 0.16666667
-        value: {x: 0.000108271866, y: 0.32942632, z: 0.000014478076}
+        value: {x: -0.391, y: -0.112, z: -0.073}
         inSlope: {x: 0, y: 0, z: 0}
         outSlope: {x: 0, y: 0, z: 0}
         tangentMode: 0
@@ -350,16 +375,7 @@ AnimationClip:
         outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
       - serializedVersion: 3
         time: 0.33333334
-        value: {x: 0.00007548185, y: 0.32942984, z: 0.0000020803245}
-        inSlope: {x: 0, y: 0, z: -0.000049352628}
-        outSlope: {x: 0, y: 0, z: -0.000049352628}
-        tangentMode: 0
-        weightedMode: 0
-        inWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
-        outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
-      - serializedVersion: 3
-        time: 0.5
-        value: {x: 0.00008937719, y: 0.3294272, z: -0.0000019727975}
+        value: {x: -0.391, y: -0.112, z: -0.073}
         inSlope: {x: 0, y: 0, z: 0}
         outSlope: {x: 0, y: 0, z: 0}
         tangentMode: 0
@@ -368,7 +384,7 @@ AnimationClip:
         outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
       - serializedVersion: 3
         time: 0.6666667
-        value: {x: 0.00007548185, y: 0.32942984, z: 0.0000020803245}
+        value: {x: -0.391, y: -0.112, z: -0.073}
         inSlope: {x: 0, y: 0, z: 0}
         outSlope: {x: 0, y: 0, z: 0}
         tangentMode: 0
@@ -378,22 +394,13 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: Armature/Spine_1/Spine_2/Spine_2.001/Shoulder.L.001/Upper Arm.L
+    path: Armature/Spine_1/Spine_2/Spine_2.001/Arms/Camera/Upper Arm_2.L
   - curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
         time: 0
-        value: {x: -0.000054791584, y: 0.3294332, z: 0.000004409543}
-        inSlope: {x: 0, y: 0, z: 0}
-        outSlope: {x: 0, y: 0, z: 0}
-        tangentMode: 0
-        weightedMode: 0
-        inWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
-        outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
-      - serializedVersion: 3
-        time: 0.16666667
-        value: {x: -0.00007732215, y: 0.3294278, z: 0.0000020253483}
+        value: {x: 0.39, y: -0.114, z: 0.062}
         inSlope: {x: 0, y: 0, z: 0}
         outSlope: {x: 0, y: 0, z: 0}
         tangentMode: 0
@@ -402,16 +409,7 @@ AnimationClip:
         outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
       - serializedVersion: 3
         time: 0.33333334
-        value: {x: -0.000054791584, y: 0.3294332, z: 0.000004409543}
-        inSlope: {x: 0, y: 0, z: 0.000008583079}
-        outSlope: {x: 0, y: 0, z: 0.000008583079}
-        tangentMode: 0
-        weightedMode: 0
-        inWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
-        outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
-      - serializedVersion: 3
-        time: 0.5
-        value: {x: -0.00006984176, y: 0.32942972, z: 0.0000048863744}
+        value: {x: 0.39, y: -0.114, z: 0.062}
         inSlope: {x: 0, y: 0, z: 0}
         outSlope: {x: 0, y: 0, z: 0}
         tangentMode: 0
@@ -420,7 +418,7 @@ AnimationClip:
         outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
       - serializedVersion: 3
         time: 0.6666667
-        value: {x: -0.000054791584, y: 0.3294332, z: 0.000004409543}
+        value: {x: 0.39, y: -0.114, z: 0.062}
         inSlope: {x: 0, y: 0, z: 0}
         outSlope: {x: 0, y: 0, z: 0}
         tangentMode: 0
@@ -430,7 +428,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: Armature/Spine_1/Spine_2/Spine_2.001/Shoulder.R.001/Upper Arm.R
+    path: Armature/Spine_1/Spine_2/Spine_2.001/Arms/Camera/Upper Arm_2.R
   m_ScaleCurves: []
   m_FloatCurves: []
   m_PPtrCurves: []
@@ -460,24 +458,6 @@ AnimationClip:
       isIntCurve: 0
       isSerializeReferenceCurve: 0
     - serializedVersion: 2
-      path: 1298915106
-      attribute: 1
-      script: {fileID: 0}
-      typeID: 4
-      customType: 0
-      isPPtrCurve: 0
-      isIntCurve: 0
-      isSerializeReferenceCurve: 0
-    - serializedVersion: 2
-      path: 3776021418
-      attribute: 1
-      script: {fileID: 0}
-      typeID: 4
-      customType: 0
-      isPPtrCurve: 0
-      isIntCurve: 0
-      isSerializeReferenceCurve: 0
-    - serializedVersion: 2
       path: 2804129855
       attribute: 4
       script: {fileID: 0}
@@ -496,7 +476,7 @@ AnimationClip:
       isIntCurve: 0
       isSerializeReferenceCurve: 0
     - serializedVersion: 2
-      path: 1298915106
+      path: 1144381945
       attribute: 4
       script: {fileID: 0}
       typeID: 4
@@ -505,7 +485,34 @@ AnimationClip:
       isIntCurve: 0
       isSerializeReferenceCurve: 0
     - serializedVersion: 2
-      path: 3776021418
+      path: 3191528602
+      attribute: 4
+      script: {fileID: 0}
+      typeID: 4
+      customType: 4
+      isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+    - serializedVersion: 2
+      path: 1144381945
+      attribute: 1
+      script: {fileID: 0}
+      typeID: 4
+      customType: 0
+      isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+    - serializedVersion: 2
+      path: 3191528602
+      attribute: 1
+      script: {fileID: 0}
+      typeID: 4
+      customType: 0
+      isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+    - serializedVersion: 2
+      path: 925561820
       attribute: 4
       script: {fileID: 0}
       typeID: 4
@@ -1225,16 +1232,7 @@ AnimationClip:
       m_Curve:
       - serializedVersion: 3
         time: 0
-        value: 0.00007548185
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 136
-        weightedMode: 0
-        inWeight: 0.33333334
-        outWeight: 0.33333334
-      - serializedVersion: 3
-        time: 0.16666667
-        value: 0.000108271866
+        value: -0.391
         inSlope: 0
         outSlope: 0
         tangentMode: 136
@@ -1243,16 +1241,7 @@ AnimationClip:
         outWeight: 0.33333334
       - serializedVersion: 3
         time: 0.33333334
-        value: 0.00007548185
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 136
-        weightedMode: 0
-        inWeight: 0.33333334
-        outWeight: 0.33333334
-      - serializedVersion: 3
-        time: 0.5
-        value: 0.00008937719
+        value: -0.391
         inSlope: 0
         outSlope: 0
         tangentMode: 136
@@ -1261,7 +1250,7 @@ AnimationClip:
         outWeight: 0.33333334
       - serializedVersion: 3
         time: 0.6666667
-        value: 0.00007548185
+        value: -0.391
         inSlope: 0
         outSlope: 0
         tangentMode: 136
@@ -1272,7 +1261,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_LocalPosition.x
-    path: Armature/Spine_1/Spine_2/Spine_2.001/Shoulder.L.001/Upper Arm.L
+    path: Armature/Spine_1/Spine_2/Spine_2.001/Arms/Camera/Upper Arm_2.L
     classID: 4
     script: {fileID: 0}
     flags: 0
@@ -1282,16 +1271,7 @@ AnimationClip:
       m_Curve:
       - serializedVersion: 3
         time: 0
-        value: 0.32942984
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 136
-        weightedMode: 0
-        inWeight: 0.33333334
-        outWeight: 0.33333334
-      - serializedVersion: 3
-        time: 0.16666667
-        value: 0.32942632
+        value: -0.112
         inSlope: 0
         outSlope: 0
         tangentMode: 136
@@ -1300,16 +1280,7 @@ AnimationClip:
         outWeight: 0.33333334
       - serializedVersion: 3
         time: 0.33333334
-        value: 0.32942984
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 136
-        weightedMode: 0
-        inWeight: 0.33333334
-        outWeight: 0.33333334
-      - serializedVersion: 3
-        time: 0.5
-        value: 0.3294272
+        value: -0.112
         inSlope: 0
         outSlope: 0
         tangentMode: 136
@@ -1318,7 +1289,7 @@ AnimationClip:
         outWeight: 0.33333334
       - serializedVersion: 3
         time: 0.6666667
-        value: 0.32942984
+        value: -0.112
         inSlope: 0
         outSlope: 0
         tangentMode: 136
@@ -1329,7 +1300,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_LocalPosition.y
-    path: Armature/Spine_1/Spine_2/Spine_2.001/Shoulder.L.001/Upper Arm.L
+    path: Armature/Spine_1/Spine_2/Spine_2.001/Arms/Camera/Upper Arm_2.L
     classID: 4
     script: {fileID: 0}
     flags: 0
@@ -1339,16 +1310,7 @@ AnimationClip:
       m_Curve:
       - serializedVersion: 3
         time: 0
-        value: 0.0000020803245
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 136
-        weightedMode: 0
-        inWeight: 0.33333334
-        outWeight: 0.33333334
-      - serializedVersion: 3
-        time: 0.16666667
-        value: 0.000014478076
+        value: -0.073
         inSlope: 0
         outSlope: 0
         tangentMode: 136
@@ -1357,16 +1319,7 @@ AnimationClip:
         outWeight: 0.33333334
       - serializedVersion: 3
         time: 0.33333334
-        value: 0.0000020803245
-        inSlope: -0.000049352628
-        outSlope: -0.000049352628
-        tangentMode: 136
-        weightedMode: 0
-        inWeight: 0.33333334
-        outWeight: 0.33333334
-      - serializedVersion: 3
-        time: 0.5
-        value: -0.0000019727975
+        value: -0.073
         inSlope: 0
         outSlope: 0
         tangentMode: 136
@@ -1375,7 +1328,7 @@ AnimationClip:
         outWeight: 0.33333334
       - serializedVersion: 3
         time: 0.6666667
-        value: 0.0000020803245
+        value: -0.073
         inSlope: 0
         outSlope: 0
         tangentMode: 136
@@ -1386,7 +1339,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_LocalPosition.z
-    path: Armature/Spine_1/Spine_2/Spine_2.001/Shoulder.L.001/Upper Arm.L
+    path: Armature/Spine_1/Spine_2/Spine_2.001/Arms/Camera/Upper Arm_2.L
     classID: 4
     script: {fileID: 0}
     flags: 0
@@ -1396,7 +1349,7 @@ AnimationClip:
       m_Curve:
       - serializedVersion: 3
         time: 0
-        value: 53.639
+        value: 170.784
         inSlope: 0
         outSlope: 0
         tangentMode: 136
@@ -1405,7 +1358,7 @@ AnimationClip:
         outWeight: 0.33333334
       - serializedVersion: 3
         time: 0.16666667
-        value: 53.639
+        value: 170.582
         inSlope: 0
         outSlope: 0
         tangentMode: 136
@@ -1414,16 +1367,16 @@ AnimationClip:
         outWeight: 0.33333334
       - serializedVersion: 3
         time: 0.33333334
-        value: 53.639
-        inSlope: 0
-        outSlope: 0
+        value: 170.784
+        inSlope: 1.5000001
+        outSlope: 1.5000001
         tangentMode: 136
         weightedMode: 0
         inWeight: 0.33333334
         outWeight: 0.33333334
       - serializedVersion: 3
         time: 0.5
-        value: 53.639
+        value: 171.082
         inSlope: 0
         outSlope: 0
         tangentMode: 136
@@ -1432,7 +1385,7 @@ AnimationClip:
         outWeight: 0.33333334
       - serializedVersion: 3
         time: 0.6666667
-        value: 53.639
+        value: 170.784
         inSlope: 0
         outSlope: 0
         tangentMode: 136
@@ -1443,7 +1396,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: localEulerAnglesRaw.x
-    path: Armature/Spine_1/Spine_2/Spine_2.001/Shoulder.L.001/Upper Arm.L
+    path: Armature/Spine_1/Spine_2/Spine_2.001/Arms/Camera/Upper Arm_2.L
     classID: 4
     script: {fileID: 0}
     flags: 16
@@ -1453,7 +1406,7 @@ AnimationClip:
       m_Curve:
       - serializedVersion: 3
         time: 0
-        value: -84.68
+        value: -91.95999
         inSlope: 0
         outSlope: 0
         tangentMode: 136
@@ -1462,7 +1415,7 @@ AnimationClip:
         outWeight: 0.33333334
       - serializedVersion: 3
         time: 0.16666667
-        value: -84.68
+        value: -90.229004
         inSlope: 0
         outSlope: 0
         tangentMode: 136
@@ -1471,16 +1424,16 @@ AnimationClip:
         outWeight: 0.33333334
       - serializedVersion: 3
         time: 0.33333334
-        value: -84.68
-        inSlope: 0
-        outSlope: 0
+        value: -91.95999
+        inSlope: -8.457002
+        outSlope: -8.457002
         tangentMode: 136
         weightedMode: 0
         inWeight: 0.33333334
         outWeight: 0.33333334
       - serializedVersion: 3
         time: 0.5
-        value: -84.68
+        value: -93.048004
         inSlope: 0
         outSlope: 0
         tangentMode: 136
@@ -1489,7 +1442,7 @@ AnimationClip:
         outWeight: 0.33333334
       - serializedVersion: 3
         time: 0.6666667
-        value: -84.68
+        value: -91.95999
         inSlope: 0
         outSlope: 0
         tangentMode: 136
@@ -1500,7 +1453,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: localEulerAnglesRaw.y
-    path: Armature/Spine_1/Spine_2/Spine_2.001/Shoulder.L.001/Upper Arm.L
+    path: Armature/Spine_1/Spine_2/Spine_2.001/Arms/Camera/Upper Arm_2.L
     classID: 4
     script: {fileID: 0}
     flags: 16
@@ -1510,7 +1463,7 @@ AnimationClip:
       m_Curve:
       - serializedVersion: 3
         time: 0
-        value: 4.289
+        value: -50.197998
         inSlope: 0
         outSlope: 0
         tangentMode: 136
@@ -1519,7 +1472,7 @@ AnimationClip:
         outWeight: 0.33333334
       - serializedVersion: 3
         time: 0.16666667
-        value: 23.626
+        value: -39.53302
         inSlope: 0
         outSlope: 0
         tangentMode: 136
@@ -1528,16 +1481,16 @@ AnimationClip:
         outWeight: 0.33333334
       - serializedVersion: 3
         time: 0.33333334
-        value: 4.289
-        inSlope: -191.64302
-        outSlope: -191.64302
+        value: -50.197998
+        inSlope: -52.670933
+        outSlope: -52.670933
         tangentMode: 136
         weightedMode: 0
         inWeight: 0.33333334
         outWeight: 0.33333334
       - serializedVersion: 3
         time: 0.5
-        value: -40.255
+        value: -57.089996
         inSlope: 0
         outSlope: 0
         tangentMode: 136
@@ -1546,7 +1499,7 @@ AnimationClip:
         outWeight: 0.33333334
       - serializedVersion: 3
         time: 0.6666667
-        value: 4.289
+        value: -50.197998
         inSlope: 0
         outSlope: 0
         tangentMode: 136
@@ -1557,7 +1510,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: localEulerAnglesRaw.z
-    path: Armature/Spine_1/Spine_2/Spine_2.001/Shoulder.L.001/Upper Arm.L
+    path: Armature/Spine_1/Spine_2/Spine_2.001/Arms/Camera/Upper Arm_2.L
     classID: 4
     script: {fileID: 0}
     flags: 16
@@ -1567,16 +1520,7 @@ AnimationClip:
       m_Curve:
       - serializedVersion: 3
         time: 0
-        value: -0.000054791584
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 136
-        weightedMode: 0
-        inWeight: 0.33333334
-        outWeight: 0.33333334
-      - serializedVersion: 3
-        time: 0.16666667
-        value: -0.00007732215
+        value: 18.843
         inSlope: 0
         outSlope: 0
         tangentMode: 136
@@ -1585,16 +1529,7 @@ AnimationClip:
         outWeight: 0.33333334
       - serializedVersion: 3
         time: 0.33333334
-        value: -0.000054791584
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 136
-        weightedMode: 0
-        inWeight: 0.33333334
-        outWeight: 0.33333334
-      - serializedVersion: 3
-        time: 0.5
-        value: -0.00006984176
+        value: 18.843
         inSlope: 0
         outSlope: 0
         tangentMode: 136
@@ -1603,7 +1538,124 @@ AnimationClip:
         outWeight: 0.33333334
       - serializedVersion: 3
         time: 0.6666667
-        value: -0.000054791584
+        value: 18.843
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 136
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: localEulerAnglesRaw.x
+    path: Armature/Spine_1/Spine_2/Spine_2.001/Arms/Camera/Upper Arm_2.L/Forearm.L
+    classID: 4
+    script: {fileID: 0}
+    flags: 16
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 2.226
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 136
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 0.33333334
+        value: 2.226
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 136
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 0.6666667
+        value: 2.226
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 136
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: localEulerAnglesRaw.y
+    path: Armature/Spine_1/Spine_2/Spine_2.001/Arms/Camera/Upper Arm_2.L/Forearm.L
+    classID: 4
+    script: {fileID: 0}
+    flags: 16
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: -34.677
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 136
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 0.33333334
+        value: -34.677
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 136
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 0.6666667
+        value: -34.677
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 136
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: localEulerAnglesRaw.z
+    path: Armature/Spine_1/Spine_2/Spine_2.001/Arms/Camera/Upper Arm_2.L/Forearm.L
+    classID: 4
+    script: {fileID: 0}
+    flags: 16
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0.39
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 136
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 0.33333334
+        value: 0.39
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 136
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 0.6666667
+        value: 0.39
         inSlope: 0
         outSlope: 0
         tangentMode: 136
@@ -1614,7 +1666,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_LocalPosition.x
-    path: Armature/Spine_1/Spine_2/Spine_2.001/Shoulder.R.001/Upper Arm.R
+    path: Armature/Spine_1/Spine_2/Spine_2.001/Arms/Camera/Upper Arm_2.R
     classID: 4
     script: {fileID: 0}
     flags: 0
@@ -1624,16 +1676,7 @@ AnimationClip:
       m_Curve:
       - serializedVersion: 3
         time: 0
-        value: 0.3294332
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 136
-        weightedMode: 0
-        inWeight: 0.33333334
-        outWeight: 0.33333334
-      - serializedVersion: 3
-        time: 0.16666667
-        value: 0.3294278
+        value: -0.114
         inSlope: 0
         outSlope: 0
         tangentMode: 136
@@ -1642,16 +1685,7 @@ AnimationClip:
         outWeight: 0.33333334
       - serializedVersion: 3
         time: 0.33333334
-        value: 0.3294332
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 136
-        weightedMode: 0
-        inWeight: 0.33333334
-        outWeight: 0.33333334
-      - serializedVersion: 3
-        time: 0.5
-        value: 0.32942972
+        value: -0.114
         inSlope: 0
         outSlope: 0
         tangentMode: 136
@@ -1660,7 +1694,7 @@ AnimationClip:
         outWeight: 0.33333334
       - serializedVersion: 3
         time: 0.6666667
-        value: 0.3294332
+        value: -0.114
         inSlope: 0
         outSlope: 0
         tangentMode: 136
@@ -1671,7 +1705,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_LocalPosition.y
-    path: Armature/Spine_1/Spine_2/Spine_2.001/Shoulder.R.001/Upper Arm.R
+    path: Armature/Spine_1/Spine_2/Spine_2.001/Arms/Camera/Upper Arm_2.R
     classID: 4
     script: {fileID: 0}
     flags: 0
@@ -1681,16 +1715,7 @@ AnimationClip:
       m_Curve:
       - serializedVersion: 3
         time: 0
-        value: 0.000004409543
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 136
-        weightedMode: 0
-        inWeight: 0.33333334
-        outWeight: 0.33333334
-      - serializedVersion: 3
-        time: 0.16666667
-        value: 0.0000020253483
+        value: 0.062
         inSlope: 0
         outSlope: 0
         tangentMode: 136
@@ -1699,16 +1724,7 @@ AnimationClip:
         outWeight: 0.33333334
       - serializedVersion: 3
         time: 0.33333334
-        value: 0.000004409543
-        inSlope: 0.000008583079
-        outSlope: 0.000008583079
-        tangentMode: 136
-        weightedMode: 0
-        inWeight: 0.33333334
-        outWeight: 0.33333334
-      - serializedVersion: 3
-        time: 0.5
-        value: 0.0000048863744
+        value: 0.062
         inSlope: 0
         outSlope: 0
         tangentMode: 136
@@ -1717,7 +1733,7 @@ AnimationClip:
         outWeight: 0.33333334
       - serializedVersion: 3
         time: 0.6666667
-        value: 0.000004409543
+        value: 0.062
         inSlope: 0
         outSlope: 0
         tangentMode: 136
@@ -1728,7 +1744,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_LocalPosition.z
-    path: Armature/Spine_1/Spine_2/Spine_2.001/Shoulder.R.001/Upper Arm.R
+    path: Armature/Spine_1/Spine_2/Spine_2.001/Arms/Camera/Upper Arm_2.R
     classID: 4
     script: {fileID: 0}
     flags: 0
@@ -1738,7 +1754,7 @@ AnimationClip:
       m_Curve:
       - serializedVersion: 3
         time: 0
-        value: 50.409
+        value: 7.042
         inSlope: 0
         outSlope: 0
         tangentMode: 136
@@ -1747,25 +1763,25 @@ AnimationClip:
         outWeight: 0.33333334
       - serializedVersion: 3
         time: 0.16666667
-        value: 49.367
-        inSlope: -12.503998
-        outSlope: -12.503998
+        value: 3.092
+        inSlope: 0
+        outSlope: 0
         tangentMode: 136
         weightedMode: 0
         inWeight: 0.33333334
         outWeight: 0.33333334
       - serializedVersion: 3
         time: 0.33333334
-        value: 37.477
-        inSlope: -57.369007
-        outSlope: -57.369007
+        value: 7.042
+        inSlope: 22.83
+        outSlope: 22.83
         tangentMode: 136
         weightedMode: 0
         inWeight: 0.33333334
         outWeight: 0.33333334
       - serializedVersion: 3
         time: 0.5
-        value: 30.244
+        value: 10.702
         inSlope: 0
         outSlope: 0
         tangentMode: 136
@@ -1774,7 +1790,7 @@ AnimationClip:
         outWeight: 0.33333334
       - serializedVersion: 3
         time: 0.6666667
-        value: 50.409
+        value: 7.042
         inSlope: 0
         outSlope: 0
         tangentMode: 136
@@ -1785,7 +1801,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: localEulerAnglesRaw.x
-    path: Armature/Spine_1/Spine_2/Spine_2.001/Shoulder.R.001/Upper Arm.R
+    path: Armature/Spine_1/Spine_2/Spine_2.001/Arms/Camera/Upper Arm_2.R
     classID: 4
     script: {fileID: 0}
     flags: 16
@@ -1795,7 +1811,7 @@ AnimationClip:
       m_Curve:
       - serializedVersion: 3
         time: 0
-        value: 83.422
+        value: -62.792
         inSlope: 0
         outSlope: 0
         tangentMode: 136
@@ -1804,25 +1820,25 @@ AnimationClip:
         outWeight: 0.33333334
       - serializedVersion: 3
         time: 0.16666667
-        value: 83.563
-        inSlope: 1.6920776
-        outSlope: 1.6920776
+        value: -62.12
+        inSlope: 0
+        outSlope: 0
         tangentMode: 136
         weightedMode: 0
         inWeight: 0.33333334
         outWeight: 0.33333334
       - serializedVersion: 3
         time: 0.33333334
-        value: 84.722
-        inSlope: 4.766991
-        outSlope: 4.766991
+        value: -62.792
+        inSlope: -5.433003
+        outSlope: -5.433003
         tangentMode: 136
         weightedMode: 0
         inWeight: 0.33333334
         outWeight: 0.33333334
       - serializedVersion: 3
         time: 0.5
-        value: 85.152
+        value: -63.931
         inSlope: 0
         outSlope: 0
         tangentMode: 136
@@ -1831,7 +1847,7 @@ AnimationClip:
         outWeight: 0.33333334
       - serializedVersion: 3
         time: 0.6666667
-        value: 83.422
+        value: -62.792
         inSlope: 0
         outSlope: 0
         tangentMode: 136
@@ -1842,7 +1858,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: localEulerAnglesRaw.y
-    path: Armature/Spine_1/Spine_2/Spine_2.001/Shoulder.R.001/Upper Arm.R
+    path: Armature/Spine_1/Spine_2/Spine_2.001/Arms/Camera/Upper Arm_2.R
     classID: 4
     script: {fileID: 0}
     flags: 16
@@ -1852,7 +1868,7 @@ AnimationClip:
       m_Curve:
       - serializedVersion: 3
         time: 0
-        value: -5.078
+        value: -141.892
         inSlope: 0
         outSlope: 0
         tangentMode: 136
@@ -1861,7 +1877,7 @@ AnimationClip:
         outWeight: 0.33333334
       - serializedVersion: 3
         time: 0.16666667
-        value: 32.906
+        value: -134.3
         inSlope: 0
         outSlope: 0
         tangentMode: 136
@@ -1870,16 +1886,16 @@ AnimationClip:
         outWeight: 0.33333334
       - serializedVersion: 3
         time: 0.33333334
-        value: -3.217
-        inSlope: -200.43001
-        outSlope: -200.43001
+        value: -141.892
+        inSlope: -44.894993
+        outSlope: -44.894993
         tangentMode: 136
         weightedMode: 0
         inWeight: 0.33333334
         outWeight: 0.33333334
       - serializedVersion: 3
         time: 0.5
-        value: -33.904
+        value: -149.265
         inSlope: 0
         outSlope: 0
         tangentMode: 136
@@ -1888,7 +1904,7 @@ AnimationClip:
         outWeight: 0.33333334
       - serializedVersion: 3
         time: 0.6666667
-        value: -5.078
+        value: -141.892
         inSlope: 0
         outSlope: 0
         tangentMode: 136
@@ -1899,7 +1915,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: localEulerAnglesRaw.z
-    path: Armature/Spine_1/Spine_2/Spine_2.001/Shoulder.R.001/Upper Arm.R
+    path: Armature/Spine_1/Spine_2/Spine_2.001/Arms/Camera/Upper Arm_2.R
     classID: 4
     script: {fileID: 0}
     flags: 16
@@ -1947,43 +1963,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    attribute: m_LocalEulerAngles.z
-    path: Armature/Spine_1/Spine_2/Spine_2.001/Shoulder.L.001/Upper Arm.L
-    classID: 4
-    script: {fileID: 0}
-    flags: 0
-  - serializedVersion: 2
-    curve:
-      serializedVersion: 2
-      m_Curve: []
-      m_PreInfinity: 2
-      m_PostInfinity: 2
-      m_RotationOrder: 4
-    attribute: m_LocalEulerAngles.y
-    path: Armature/Spine_1/Spine_2/Spine_2.001/Shoulder.L.001/Upper Arm.L
-    classID: 4
-    script: {fileID: 0}
-    flags: 0
-  - serializedVersion: 2
-    curve:
-      serializedVersion: 2
-      m_Curve: []
-      m_PreInfinity: 2
-      m_PostInfinity: 2
-      m_RotationOrder: 4
     attribute: m_LocalEulerAngles.x
-    path: Armature/Spine_1/Spine_2/Spine_2.001/Shoulder.L.001/Upper Arm.L
-    classID: 4
-    script: {fileID: 0}
-    flags: 0
-  - serializedVersion: 2
-    curve:
-      serializedVersion: 2
-      m_Curve: []
-      m_PreInfinity: 2
-      m_PostInfinity: 2
-      m_RotationOrder: 4
-    attribute: m_LocalEulerAngles.z
     path: Armature/Hip/Thigh.L
     classID: 4
     script: {fileID: 0}
@@ -2007,7 +1987,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    attribute: m_LocalEulerAngles.x
+    attribute: m_LocalEulerAngles.z
     path: Armature/Hip/Thigh.L
     classID: 4
     script: {fileID: 0}
@@ -2019,8 +1999,8 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    attribute: m_LocalEulerAngles.x
-    path: Armature/Spine_1/Spine_2/Spine_2.001/Shoulder.R.001/Upper Arm.R
+    attribute: m_LocalEulerAngles.z
+    path: Armature/Spine_1/Spine_2/Spine_2.001/Arms/Camera/Upper Arm_2.L
     classID: 4
     script: {fileID: 0}
     flags: 0
@@ -2032,7 +2012,19 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_LocalEulerAngles.y
-    path: Armature/Spine_1/Spine_2/Spine_2.001/Shoulder.R.001/Upper Arm.R
+    path: Armature/Spine_1/Spine_2/Spine_2.001/Arms/Camera/Upper Arm_2.L
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve: []
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalEulerAngles.x
+    path: Armature/Spine_1/Spine_2/Spine_2.001/Arms/Camera/Upper Arm_2.L
     classID: 4
     script: {fileID: 0}
     flags: 0
@@ -2044,7 +2036,67 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_LocalEulerAngles.z
-    path: Armature/Spine_1/Spine_2/Spine_2.001/Shoulder.R.001/Upper Arm.R
+    path: Armature/Spine_1/Spine_2/Spine_2.001/Arms/Camera/Upper Arm_2.L/Forearm.L
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve: []
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalEulerAngles.y
+    path: Armature/Spine_1/Spine_2/Spine_2.001/Arms/Camera/Upper Arm_2.L/Forearm.L
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve: []
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalEulerAngles.x
+    path: Armature/Spine_1/Spine_2/Spine_2.001/Arms/Camera/Upper Arm_2.L/Forearm.L
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve: []
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalEulerAngles.x
+    path: Armature/Spine_1/Spine_2/Spine_2.001/Arms/Camera/Upper Arm_2.R
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve: []
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalEulerAngles.y
+    path: Armature/Spine_1/Spine_2/Spine_2.001/Arms/Camera/Upper Arm_2.R
+    classID: 4
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve: []
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_LocalEulerAngles.z
+    path: Armature/Spine_1/Spine_2/Spine_2.001/Arms/Camera/Upper Arm_2.R
     classID: 4
     script: {fileID: 0}
     flags: 0

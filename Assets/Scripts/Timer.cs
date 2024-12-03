@@ -9,6 +9,7 @@ public class Timer : MonoBehaviour
     [SerializeField] TextMeshProUGUI timertext;
     [SerializeField] float remainingTime;
     // Update is called once per frame
+   
     void Update()
     {
         //make sure that the value doesnt go below 0:00
@@ -26,6 +27,8 @@ public class Timer : MonoBehaviour
         //{
 
        // }
+      
+           
        
         int Minutes = Mathf.FloorToInt(remainingTime / 60);
         int Seconds = Mathf.FloorToInt(remainingTime % 60);

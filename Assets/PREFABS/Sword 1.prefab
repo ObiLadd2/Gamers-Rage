@@ -1,6 +1,6 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
---- !u!1001 &7032771701208217650
+--- !u!1001 &2298187494588693816
 PrefabInstance:
   m_ObjectHideFlags: 0
   serializedVersion: 2
@@ -22,7 +22,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 0d55c8171a7eeb54bac8b673e5ec3d67, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 2.058
+      value: 4.81
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 0d55c8171a7eeb54bac8b673e5ec3d67, type: 3}
       propertyPath: m_LocalPosition.y
@@ -30,7 +30,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 0d55c8171a7eeb54bac8b673e5ec3d67, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 6.6
+      value: 16.903
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 0d55c8171a7eeb54bac8b673e5ec3d67, type: 3}
       propertyPath: m_LocalRotation.w
@@ -78,29 +78,29 @@ PrefabInstance:
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 0d55c8171a7eeb54bac8b673e5ec3d67, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 405194964313463555}
+      addedObject: {fileID: 6839371039263437170}
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 0d55c8171a7eeb54bac8b673e5ec3d67, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 6946931104881679323}
+      addedObject: {fileID: 8710622587984796997}
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 0d55c8171a7eeb54bac8b673e5ec3d67, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 7504872401406689771}
+      addedObject: {fileID: 4983277301658844731}
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 0d55c8171a7eeb54bac8b673e5ec3d67, type: 3}
       insertIndex: -1
-      addedObject: {fileID: -5212178837417054345}
+      addedObject: {fileID: 5540730572919993397}
   m_SourcePrefab: {fileID: 100100000, guid: 0d55c8171a7eeb54bac8b673e5ec3d67, type: 3}
---- !u!1 &7879053355834819939 stripped
+--- !u!1 &1379689766999097449 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 0d55c8171a7eeb54bac8b673e5ec3d67, type: 3}
-  m_PrefabInstance: {fileID: 7032771701208217650}
+  m_PrefabInstance: {fileID: 2298187494588693816}
   m_PrefabAsset: {fileID: 0}
---- !u!54 &405194964313463555
+--- !u!54 &6839371039263437170
 Rigidbody:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7879053355834819939}
+  m_GameObject: {fileID: 1379689766999097449}
   serializedVersion: 4
   m_Mass: 1
   m_Drag: 0
@@ -121,13 +121,13 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
---- !u!65 &6946931104881679323
+--- !u!65 &8710622587984796997
 BoxCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7879053355834819939}
+  m_GameObject: {fileID: 1379689766999097449}
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -142,29 +142,28 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.03575, y: 0.050000004, z: 0.34487948}
   m_Center: {x: 0.000025171787, y: 0, z: 0.12159646}
---- !u!114 &7504872401406689771
+--- !u!114 &4983277301658844731
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7879053355834819939}
+  m_GameObject: {fileID: 1379689766999097449}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 3d69bfbf684c9d74fae467aac45c0b28, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   ObjectName: Katana (E)
-  sword: {fileID: 0}
-  animator: {fileID: 0}
---- !u!95 &-5212178837417054345
+  sword: {fileID: 2438489548206589735, guid: 7f52cfdff68c6bb4287c919b45a707c2, type: 3}
+--- !u!95 &5540730572919993397
 Animator:
   serializedVersion: 5
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7879053355834819939}
+  m_GameObject: {fileID: 1379689766999097449}
   m_Enabled: 1
   m_Avatar: {fileID: 0}
   m_Controller: {fileID: 9100000, guid: 8f1687457111ba445bfbf0df30a5fc74, type: 2}

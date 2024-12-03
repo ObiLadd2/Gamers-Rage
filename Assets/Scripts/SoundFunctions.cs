@@ -13,4 +13,8 @@ public class SoundFunctions : MonoBehaviour
     {
         SoundManager.Playsound(SoundType.Walk);
     }
+   public void Punch()
+    {
+        SoundManager.Playsound(SoundType.SwordAttack);
+    }
 }

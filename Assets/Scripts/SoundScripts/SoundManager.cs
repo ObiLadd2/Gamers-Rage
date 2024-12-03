@@ -11,6 +11,8 @@ public enum SoundType
     Rage,
     Walk,
     Background,
+    fuse,
+    explode,
 
    
     

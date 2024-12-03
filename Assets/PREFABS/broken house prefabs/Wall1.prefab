@@ -1219,6 +1219,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4574542232388315279}
+  - component: {fileID: 1379572220574838375}
   m_Layer: 0
   m_Name: Wall1
   m_TagString: Untagged
@@ -1259,6 +1260,18 @@ Transform:
   - {fileID: 1614193272347299317}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 90}
+--- !u!114 &1379572220574838375
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3128853872984088736}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 818446a3166d326498f1c6314e3c3af7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &4338044492202692306
 GameObject:
   m_ObjectHideFlags: 0

@@ -102,7 +102,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 806c051a002547845a9cc5db33dc6bfc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  broken: {fileID: 6810176687904930159, guid: 0ed464c4d91e7984d9642c5fd8fa0393, type: 3}
+  broken: {fileID: 3618432567828257904, guid: b22ab1fe1e5c7484e92226819e53a745, type: 3}
   health: 100
 --- !u!65 &721161945118581771
 BoxCollider:

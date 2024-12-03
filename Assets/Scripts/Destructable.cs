@@ -4,6 +4,7 @@ using System.Runtime.CompilerServices;
 using Unity.VisualScripting;
 using UnityEditor;
 using UnityEngine;
+using UnityEngine.SocialPlatforms.Impl;
 using UnityEngine.UIElements;
 
 public class Destructable : MonoBehaviour
@@ -36,5 +37,6 @@ public class Destructable : MonoBehaviour
     {
         Destroy(gameObject);
         Instantiate(broken,transform.position,transform.rotation);
+        PointsManager.instance.AddPoints();
     }
 }

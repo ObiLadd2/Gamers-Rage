@@ -1,13 +1,14 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.UIElements;
 
 public class DropWeapon : MonoBehaviour
 {
     public Animator animator;
-    public GameObject swordPrefab;
+    public GameObject NonEquipedWeapon;
     public GameObject EquipedSword;
-    private Transform droppedObject;
+    
     InputManager inputManager;
 
     private void Start()
@@ -22,8 +23,9 @@ public class DropWeapon : MonoBehaviour
         if (animator.GetBool("HasWeapon") && inputManager.onFoot.Drop.triggered)
         {
             EquipedSword.SetActive(false);
-            Instantiate(swordPrefab, transform.position, transform.rotation);
+            NonEquipedWeapon.SetActive(true);
             animator.SetBool("HasWeapon", false);
+            NonEquipedWeapon.transform.position = EquipedSword.transform.position;
         }
     }
 }

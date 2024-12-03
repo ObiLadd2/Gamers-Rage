@@ -23,6 +23,7 @@ public class InputManager : MonoBehaviour
         
         look = GetComponent<PlayerLook>();
         onFoot.Jump.performed += ctx => Player.Jump();
+        
     }
     private void Start()
     {

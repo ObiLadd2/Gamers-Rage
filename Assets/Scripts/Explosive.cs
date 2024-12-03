@@ -12,23 +12,12 @@ public class Explosive : MonoBehaviour
 
     private void OnTriggerEnter(Collider other)
     {
-        GameObject _exp = Instantiate(exp, transform.position, Quaternion.identity);
-        Destroy(_exp,3);
+     //exp.SetActive(true); //spawns in the explosion vfx
+      //Destroy(gameObject,2.1f); 
+      
         Invoke("knockback", 1);
-        Destroy(gameObject,2.1f);
-        if  (other.CompareTag("Broke"))
-        {
-            Debug.Log("boom");
-              
-                Destructable destructable = other.GetComponent<Destructable>();
-
-                if (destructable != null)
-                {
-                    destructable.Health -= Damage;
-
-                }
-
-        }
+        Debug.Log("boom");
+       
     }
    
 

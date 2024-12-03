@@ -6,9 +6,11 @@ using UnityEditor.Experimental.GraphView;
 using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.InputSystem;
+using UnityEngine.SocialPlatforms.Impl;
 
 public class Player : MonoBehaviour
 {
+  
     public Animator Manim;
     private CharacterController controller;
     //private PlayerInput inputActions;
@@ -17,16 +19,16 @@ public class Player : MonoBehaviour
     public float speed = 5f;
     public float gravity = -10f;
     public float jumpHeight = 3f;
-    
+
+
 
    
-   
-
     // Start is called before the first frame update
     void Start()
     {
         controller = GetComponent<CharacterController>();
         
+
     }
 
     // Update is called once per frame
@@ -60,7 +62,7 @@ public class Player : MonoBehaviour
         }
         controller.Move(velocity  * Time.deltaTime);
         
-        Debug.Log(velocity.y);
+        //Debug.Log(velocity.y);
         
         
     }
@@ -72,10 +74,10 @@ public class Player : MonoBehaviour
             velocity.y = Mathf.Sqrt(jumpHeight * -3.0f * gravity);
         }
     }
-    public void Attack()
+    public void PickUp()
     {
-        SoundManager.Playsound(SoundType.SwordAttack);
+        Manim.SetBool("HasWeapon", true);
     }
-
+   
 
 }
