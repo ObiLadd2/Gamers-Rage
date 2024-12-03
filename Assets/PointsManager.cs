@@ -20,6 +20,7 @@ public class PointsManager : MonoBehaviour
     }
     void Start()
     {
+        highscore = PlayerPrefs.GetInt("highscore", 0);
         ScoreText.text = score.ToString() + ": POINTS";
         HighScoreText.text = "HIGHSCORE;" + highscore.ToString();
     }
@@ -28,5 +29,10 @@ public class PointsManager : MonoBehaviour
     {
         score += 100;
         ScoreText.text = score.ToString() + ": POINTS";
+        if(highscore < score)
+        {
+          PlayerPrefs.SetInt("highscore", score);
+        }
+
     }
 }
