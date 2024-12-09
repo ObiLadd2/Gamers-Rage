@@ -14,6 +14,7 @@ public class DestroyAfterTime : MonoBehaviour
 
     private void POP()
     {
+        Debug.Log(gameObject.name + " popped");
         SoundManager.Playsound(SoundType.POP,0.5f);
     }
 }

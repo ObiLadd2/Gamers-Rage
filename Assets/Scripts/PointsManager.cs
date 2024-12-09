@@ -38,7 +38,7 @@ public class PointsManager : MonoBehaviour
        if(highscore < score)
        {
           PlayerPrefs.SetInt("highscore", score);
-        }
+       }
 
     }
 

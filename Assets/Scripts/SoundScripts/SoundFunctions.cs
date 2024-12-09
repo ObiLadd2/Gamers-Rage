@@ -29,6 +29,6 @@ public class SoundFunctions : MonoBehaviour
     }
     public void HeavyBreath()
     {
-        SoundManager.Playsound(SoundType.HBreath);
+        SoundManager.Playsound(SoundType.HBreath,1);
     }
 }
