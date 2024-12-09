@@ -85,9 +85,6 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 0d55c8171a7eeb54bac8b673e5ec3d67, type: 3}
       insertIndex: -1
       addedObject: {fileID: 4983277301658844731}
-    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 0d55c8171a7eeb54bac8b673e5ec3d67, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 5540730572919993397}
   m_SourcePrefab: {fileID: 100100000, guid: 0d55c8171a7eeb54bac8b673e5ec3d67, type: 3}
 --- !u!1 &1379689766999097449 stripped
 GameObject:
@@ -156,24 +153,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   ObjectName: Katana (E)
   sword: {fileID: 2438489548206589735, guid: 7f52cfdff68c6bb4287c919b45a707c2, type: 3}
---- !u!95 &5540730572919993397
-Animator:
-  serializedVersion: 5
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1379689766999097449}
-  m_Enabled: 1
-  m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 9100000, guid: 8f1687457111ba445bfbf0df30a5fc74, type: 2}
-  m_CullingMode: 0
-  m_UpdateMode: 0
-  m_ApplyRootMotion: 0
-  m_LinearVelocityBlending: 0
-  m_StabilizeFeet: 0
-  m_WarningMessage: 
-  m_HasTransformHierarchy: 1
-  m_AllowConstantClipSamplingOptimization: 1
-  m_KeepAnimatorStateOnDisable: 0
-  m_WriteDefaultValuesOnDisable: 0
+  anim: {fileID: 0}
+  swordUI: {fileID: 0}
+  HandUI: {fileID: 0}

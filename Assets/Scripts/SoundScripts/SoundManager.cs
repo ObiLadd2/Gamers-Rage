@@ -14,6 +14,8 @@ public enum SoundType
     fuse,
     explode,
     POP,
+    Congrats,
+    HBreath,
    
     
 
