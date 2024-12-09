@@ -27,7 +27,8 @@ public class Player : MonoBehaviour
     void Start()
     {
         controller = GetComponent<CharacterController>();
-        
+         Cursor.visible = false;
+        Cursor.lockState = CursorLockMode.Locked;
 
     }
 
@@ -35,7 +36,8 @@ public class Player : MonoBehaviour
     void Update()
     {
         isGrounded = controller.isGrounded;
-    
+       
+
     }
     public void ProcessMove(Vector2 input)
     { 

@@ -9,7 +9,11 @@ public class DropWeapon : MonoBehaviour
     public GameObject NonEquipedWeapon;
     public GameObject EquipedSword;
     
+    
     InputManager inputManager;
+
+    public GameObject swordUI;
+    public GameObject HandUI;
 
     private void Start()
     {
@@ -26,6 +30,9 @@ public class DropWeapon : MonoBehaviour
             NonEquipedWeapon.SetActive(true);
             animator.SetBool("HasWeapon", false);
             NonEquipedWeapon.transform.position = EquipedSword.transform.position;
+            swordUI.SetActive(false);
+            HandUI.SetActive(true);
+
         }
     }
 }

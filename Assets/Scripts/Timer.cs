@@ -3,6 +3,7 @@ using System.Collections;
 using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class Timer : MonoBehaviour
 {
@@ -17,16 +18,16 @@ public class Timer : MonoBehaviour
         {
             remainingTime -= Time.deltaTime;
         }
-        else if (remainingTime < 0)
+        else if (remainingTime < 10)
         {
-            remainingTime = 0.00f;
+           
             timertext.color = Color.red;
+        } else if (remainingTime < 0) 
+        { 
+            remainingTime = 0;
         }
         // to give the player an indication of how much time they have left.
-        //if (remainingTime > 10f)
-        //{
-
-       // }
+        
       
            
        

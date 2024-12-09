@@ -13,18 +13,19 @@ public class Explosive : MonoBehaviour
     private void OnTriggerEnter(Collider other)
     {
      //exp.SetActive(true); //spawns in the explosion vfx
-      //Destroy(gameObject,2.1f); 
+      Destroy(gameObject,2.1f); 
       
-        Invoke("knockback", 1);
+        Invoke("knockback", 2);
         Debug.Log("boom");
+        Invoke("BOOMSFX", 2);
        
     }
    
 
     private void knockback()
     {
-      
-         Collider[] colliders = Physics.OverlapSphere(transform.position, radius);
+       
+        Collider[] colliders = Physics.OverlapSphere(transform.position, radius);
         foreach (Collider nearby in colliders)
         {
             Rigidbody rb = nearby.GetComponent<Rigidbody>();
@@ -36,5 +37,9 @@ public class Explosive : MonoBehaviour
             }
 
         }
+    }
+    private void BOOMSFX()
+    {
+        SoundManager.Playsound(SoundType.explode); 
     }
 }

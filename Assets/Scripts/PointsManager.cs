@@ -22,7 +22,7 @@ public class PointsManager : MonoBehaviour
     {
         highscore = PlayerPrefs.GetInt("highscore", 0);
         ScoreText.text = score.ToString() + ": POINTS";
-        HighScoreText.text = "HIGHSCORE;" + highscore.ToString();
+        HighScoreText.text = "HIGHSCORE: " + highscore.ToString();
     }
 
   public void AddPoints()

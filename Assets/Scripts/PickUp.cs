@@ -9,6 +9,8 @@ public class PickUp : Interactable
     [SerializeField]  
     private GameObject sword;
     public Animator anim;
+    public GameObject swordUI;
+    public GameObject HandUI;
 
     protected override void Interact()
     {
@@ -18,8 +20,8 @@ public class PickUp : Interactable
         sword.SetActive(true);
         
         anim.SetBool("HasWeapon",true);
-        
-        
+        swordUI.SetActive(true);
+        HandUI.SetActive(false);
 
 
     }

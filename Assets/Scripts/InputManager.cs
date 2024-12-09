@@ -8,9 +8,9 @@ public class InputManager : MonoBehaviour
     private PlayerInput playerInput;
      public PlayerInput.OnFootActions onFoot;
 
-    //for animations 
+    
   public Animator animM;
-    //private bool isMoving = false;
+    
     
 
     private Player Player;

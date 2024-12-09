@@ -11,8 +11,9 @@ public class Canon : Interactable
     protected override void Interact()
     {
         Debug.Log("interacted with " + gameObject.name);
-        //SoundManager.Playsound(SoundType.fuse);
+        
         Destroy(gameObject,2f);
         Gunpowder.SetActive(true);
+        SoundManager.Playsound(SoundType.fuse,0.5f);
     }
 }

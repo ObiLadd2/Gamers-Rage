@@ -13,7 +13,7 @@ public enum SoundType
     Background,
     fuse,
     explode,
-
+    POP,
    
     
 
@@ -26,6 +26,7 @@ public class SoundManager : MonoBehaviour
     [SerializeField] private SoundList[] soundList;
    private static SoundManager instance;
     private AudioSource audioSource;
+    
 
     private void Awake()
     {
@@ -37,7 +38,7 @@ public class SoundManager : MonoBehaviour
     {
         audioSource = GetComponent<AudioSource>();
     }
-    public static void Playsound(SoundType sound,float Volume = 1)
+    public static void Playsound(SoundType sound,float Volume = 0.7f )
     {
         AudioClip[] clips = instance.soundList[(int)sound].Sounds;
         AudioClip randomClip = clips[UnityEngine.Random.Range(0, clips.Length)];

@@ -16,5 +16,15 @@ public class SoundFunctions : MonoBehaviour
    public void Punch()
     {
         SoundManager.Playsound(SoundType.SwordAttack);
+        Debug.Log("punch");
+    }
+    public void Fuze()
+    {
+        SoundManager.Playsound(SoundType.fuse);
+        Debug.Log("Fuze");
+    }
+    public void RageSwing()
+    {
+        SoundManager.Playsound(SoundType.Rage,0.5f);
     }
 }
