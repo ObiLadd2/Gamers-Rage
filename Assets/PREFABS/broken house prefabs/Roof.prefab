@@ -461,6 +461,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 818446a3166d326498f1c6314e3c3af7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  popVFX: {fileID: 8771972552311404799, guid: bbf9e36a48d6c5648a13889afab076fd, type: 3}
 --- !u!1 &2234610770896878784
 GameObject:
   m_ObjectHideFlags: 0

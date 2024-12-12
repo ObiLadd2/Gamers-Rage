@@ -26,14 +26,18 @@ public class Timer : MonoBehaviour
         } else if (remainingTime < 0) 
         {
             remainingTime = 0.00f;
-            timertext.color = Color.red;
+            
             if(pm.highscore < pm.score )
             {
                 Congradulations();
+                Invoke("GameOver", 4);
             }
         }
         // to give the player an indication of how much time they have left.
-
+        if(remainingTime <= 30f)
+        {
+            timertext.color = Color.red;
+        }
        
 
 
@@ -49,5 +53,12 @@ public class Timer : MonoBehaviour
         Congrats.SetActive(true);
         SoundManager.Playsound(SoundType.Congrats);
         Debug.Log("Congrats");
+        
+    }
+    private void GameOver()
+    {
+        SceneManager.LoadScene(0);
+        Cursor.lockState = CursorLockMode.Confined;
+
     }
 }
