@@ -8,7 +8,7 @@ using UnityEngine.EventSystems;
 using UnityEngine.InputSystem;
 using UnityEngine.SocialPlatforms.Impl;
 
-public class Player : MonoBehaviour
+public class Player : MonoBehaviour // contains all player input functionality
 {
   
     public Animator Manim;

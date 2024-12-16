@@ -24,14 +24,14 @@ public class DropWeapon : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (animator.GetBool("HasWeapon") && inputManager.onFoot.Drop.triggered)
+        if (animator.GetBool("HasWeapon") && inputManager.onFoot.Drop.triggered)// make player drop the sword
         {
-            EquipedSword.SetActive(false);
-            NonEquipedWeapon.SetActive(true);
-            animator.SetBool("HasWeapon", false);
-            NonEquipedWeapon.transform.position = EquipedSword.transform.position;
-            swordUI.SetActive(false);
-            HandUI.SetActive(true);
+            EquipedSword.SetActive(false);// calls on the sword to make it dissapear 
+            NonEquipedWeapon.SetActive(true);// calls on the world sowrd to make it appear
+            animator.SetBool("HasWeapon", false);// controlls the animator to prevent unwanted animation.
+            NonEquipedWeapon.transform.position = EquipedSword.transform.position;// the world sword appears where the equipped sword dissapeared. 
+            swordUI.SetActive(false);// lets player know they dont have sword
+            HandUI.SetActive(true);// lets player know they are using thier hands
 
         }
     }

@@ -25,16 +25,16 @@ public class PlayerInteract : MonoBehaviour
     void Update()
     {
        playerUI.UpdateText(string.Empty);
-       Ray ray = new Ray(cam.transform.position, cam.transform.forward); 
-        Debug.DrawRay(ray.origin, ray.direction * distance);
-        RaycastHit hitInfo;
+        Ray ray = new Ray(cam.transform.position, cam.transform.forward);// to have a ray come from the centre of the camera.
+        Debug.DrawRay(ray.origin, ray.direction * distance); // draws the ray
+        RaycastHit hitInfo; //the hit object
         if (Physics.Raycast(ray, out hitInfo, distance, mask)){
-            if(hitInfo.collider.GetComponent<Collider>() != null)
+            if(hitInfo.collider.GetComponent<Collider>() != null) // if the ray cast detects the interactable object 
             {
-                Interactable interactable = hitInfo.collider.GetComponent<Interactable>();
-                playerUI.UpdateText(interactable.ObjectName);
+                Interactable interactable = hitInfo.collider.GetComponent<Interactable>();// getting the data from he interactable object
+                playerUI.UpdateText(interactable.ObjectName); //shows the player what object they are looking at. INHERITS FROM PLAYER UI class
 
-                if (inputManager.onFoot.Interact.triggered)
+                if (inputManager.onFoot.Interact.triggered) // if the player presses the "INTERACT" button refernecing the character controller run the script.
                 {
                     interactable.BaseInteract();  
                 }
