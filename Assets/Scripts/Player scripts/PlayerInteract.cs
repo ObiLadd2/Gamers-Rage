@@ -4,6 +4,7 @@ using UnityEngine;
 
 public class PlayerInteract : MonoBehaviour
 {
+    [SerializeField]
     private Camera cam;
     [SerializeField]
     private float distance = 3f;
@@ -24,15 +25,15 @@ public class PlayerInteract : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-       playerUI.UpdateText(string.Empty);
+      // playerUI.UpdateText(string.Empty);
         Ray ray = new Ray(cam.transform.position, cam.transform.forward);// to have a ray come from the centre of the camera.
-        Debug.DrawRay(ray.origin, ray.direction * distance); // draws the ray
+        Debug.DrawLine(ray.origin, ray.origin + ray.direction * distance, Color.red); // draws a line in the scene view to show where the ray is going.
         RaycastHit hitInfo; //the hit object
         if (Physics.Raycast(ray, out hitInfo, distance, mask)){
             if(hitInfo.collider.GetComponent<Collider>() != null) // if the ray cast detects the interactable object 
             {
                 Interactable interactable = hitInfo.collider.GetComponent<Interactable>();// getting the data from he interactable object
-                playerUI.UpdateText(interactable.ObjectName); //shows the player what object they are looking at. INHERITS FROM PLAYER UI class
+                //playerUI.UpdateText(interactable.ObjectName); //shows the player what object they are looking at. INHERITS FROM PLAYER UI class
 
                 if (inputManager.onFoot.Interact.triggered) // if the player presses the "INTERACT" button refernecing the character controller run the script.
                 {

@@ -8,7 +8,7 @@ public class InputManager : MonoBehaviour
     private PlayerInput playerInput; // referneces the play input script generated from the controller in the input system
      public PlayerInput.OnFootActions onFoot; // references the onfoot action map in the controller
     
-  public Animator animM;
+  //public Animator animM;
     
     
 
@@ -26,7 +26,7 @@ public class InputManager : MonoBehaviour
     }
     private void Start()
     {
-        animM = GetComponent<Animator>();
+       // animM = GetComponent<Animator>();
    }
 
     
@@ -38,7 +38,7 @@ public class InputManager : MonoBehaviour
        
         if (Input.GetKeyDown(KeyCode.Mouse0))
         { //to set off the attack trigger in teh animation to cause the player to attack.
-            animM.SetTrigger("Attack");
+           // animM.SetTrigger("Attack");
             
         }
     }

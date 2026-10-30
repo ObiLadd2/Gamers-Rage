@@ -11,7 +11,7 @@ using UnityEngine.SocialPlatforms.Impl;
 public class Player : MonoBehaviour // contains all player input functionality
 {
   
-    public Animator Manim;
+    //public Animator Manim;
     private CharacterController controller;
     //private PlayerInput inputActions;
     private Vector3 velocity;
@@ -48,13 +48,13 @@ public class Player : MonoBehaviour // contains all player input functionality
         controller.Move(transform.TransformDirection(moveDirection) * speed * Time.deltaTime);
         
         //checking to see if the player is moving and applying that to the animator.
-       if(input.x == 0 && moveDirection.z == 0)
-        {
-            Manim.SetBool("CanMove", false);
-        } else
-        {
-            Manim.SetBool("CanMove",true);
-        }
+       //if(input.x == 0 && moveDirection.z == 0)
+       // {
+       //     Manim.SetBool("CanMove", false);
+       // } else
+       // {
+       //     Manim.SetBool("CanMove",true);
+       // }
        
         //jump data refereing to the inputmanager
         velocity.y += gravity * Time.deltaTime;
@@ -78,7 +78,7 @@ public class Player : MonoBehaviour // contains all player input functionality
     }
     public void PickUp()
     {
-        Manim.SetBool("HasWeapon", true);
+       // Manim.SetBool("HasWeapon", true);
     }
    
 
