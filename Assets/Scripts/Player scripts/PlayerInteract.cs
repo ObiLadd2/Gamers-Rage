@@ -12,14 +12,14 @@ public class PlayerInteract : MonoBehaviour
     private LayerMask mask;
 
     private PlayerUI playerUI;
-    private InputManager inputManager;
+    //private InputManager inputManager;
     // Start is called before the first frame update
  
     void Start()
     {
         cam = GetComponent<PlayerLook>().cam;   
         playerUI = GetComponent<PlayerUI>();
-        inputManager = GetComponent<InputManager>();
+        //inputManager = GetComponent<InputManager>();
     }
 
     // Update is called once per frame
@@ -35,7 +35,7 @@ public class PlayerInteract : MonoBehaviour
                 Interactable interactable = hitInfo.collider.GetComponent<Interactable>();// getting the data from he interactable object
                 //playerUI.UpdateText(interactable.ObjectName); //shows the player what object they are looking at. INHERITS FROM PLAYER UI class
 
-                if (inputManager.onFoot.Interact.triggered) // if the player presses the "INTERACT" button refernecing the character controller run the script.
+                //if (inputManager.onFoot.Interact.triggered) // if the player presses the "INTERACT" button refernecing the character controller run the script.
                 {
                     interactable.BaseInteract();  
                 }

@@ -4,26 +4,34 @@ using UnityEngine;
 
 public class PlayerLook : MonoBehaviour
 {
-    public Camera cam;
-    public float xRotation = 0f;
+     public Camera cam;
+    private float xRotation;
+    private float yRotation;
 
     public float xSensitivity = 30f;
     public float ySensitivity = 30f;
 
-    private void Update()
+    public Transform orientation;
+    private void Start()
     {
         Cursor.lockState = CursorLockMode.Locked;
+        Cursor.visible = false;
     }
-    public void ProcessLook(Vector2 input)
+    private void Update()
     {
-        float mouseX = input.x;
-        float mouseY = input.y;
+        //Get mouse input
+        float mouseX = Input.GetAxisRaw("Mouse X") * Time.deltaTime * ySensitivity;
+        float mouseY = Input.GetAxisRaw("Mouse Y") * Time.deltaTime * ySensitivity;
 
-        xRotation -= (mouseY *Time.deltaTime)* ySensitivity;
-        xRotation = Mathf.Clamp(xRotation, -80f, 80f);
+        yRotation += mouseX;
+        xRotation -= mouseY;
 
-        cam.transform.localRotation = Quaternion.Euler(xRotation, 0f, 0f);
+        xRotation = Mathf.Clamp(xRotation, -90f, 90f);
 
-        transform.Rotate(Vector3.up * (mouseX * Time.deltaTime) * xSensitivity);
+
+
+        //rotate cam and orientation
+        transform.rotation = Quaternion.Euler(xRotation, yRotation, 0);
+        orientation.rotation = Quaternion.Euler(0, yRotation, 0);
     }
 }
