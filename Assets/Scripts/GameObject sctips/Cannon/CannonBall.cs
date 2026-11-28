@@ -14,7 +14,7 @@ public class CannonBall: MonoBehaviour
     {
        
         Destroy(gameObject,2.1f);
-        if  (other.CompareTag("Broke"))
+        if  (other.gameObject.TryGetComponent<Destructable>(out Destructable destructable))
         {
             GameObject _exp = Instantiate(exp, transform.position, Quaternion.identity);
             Invoke("CannonKnockBack", 1f);
@@ -22,10 +22,10 @@ public class CannonBall: MonoBehaviour
             Destroy(_exp, 2f);
             
             // do damage to the Destructable object else nothing happens.
-                Destructable destructable = other.GetComponent<Destructable>();
+              
                 if (destructable != null)
                 {
-                    destructable.Health -= Damage;
+                    destructable.health -= Damage;
 
                 } 
 

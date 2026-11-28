@@ -4,7 +4,7 @@ using UnityEngine;
 
 using UnityEngine.Tilemaps;
 
-[CreateAssetMenu(menuName = "Scriptable Object/Item")]
+[CreateAssetMenu(fileName = "ScriptableItem", menuName = "New Item")]
 public class Item : ScriptableObject
 {
 
@@ -15,9 +15,9 @@ public class Item : ScriptableObject
     [Header("Only UI")]
 
     public bool Stackable = true;
-
+    
     [ Header("Only GamePlay") ]
-    public TileBase tile;
+    public GameObject WeaponPrefab;
    
     public ItemType itemType;
     public ActionType actionType;
@@ -30,12 +30,15 @@ public class Item : ScriptableObject
 }
  public enum ItemType
  {
-        Tool,
-        Material,
- }
+        Melee,
+        Ranged,
+        Thrown,
+
+}
 
  public enum ActionType
  {
-        Mine,
-        Dig,
+        Attack,
+        Shoot,
+        ThrowAttack,
  }

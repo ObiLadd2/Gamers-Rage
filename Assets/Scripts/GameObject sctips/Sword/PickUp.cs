@@ -5,23 +5,16 @@ using UnityEngine.SocialPlatforms.Impl;
 
 public class PickUp : Interactable
 {
-    
-    [SerializeField]  
-    private GameObject sword;
-    public Animator anim;
-    public GameObject swordUI;
-    public GameObject HandUI;
+
+    [SerializeField]
+    Item item = null; 
 
     protected override void Interact()
     {
-        Debug.Log("interacted with "  + gameObject.name);
-        SoundManager.Playsound(SoundType.SwordEquip);
-        gameObject.SetActive(false);
-        sword.SetActive(true);
-        
-        anim.SetBool("HasWeapon",true);
-        swordUI.SetActive(true);
-        HandUI.SetActive(false);
+       
+      //  item = 
+
+
 
 
     }

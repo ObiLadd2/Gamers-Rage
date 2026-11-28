@@ -11,17 +11,12 @@ public class Weapon : MonoBehaviour
 
     private void OnTriggerEnter(Collider other)
     {
-        if (other.CompareTag("Broke"))
+        if (other.gameObject.TryGetComponent<Destructable>(out Destructable destructable))
         {
-            Debug.Log("Hit");
-            Sparks();
-            SoundManager.Playsound(SoundType.SwordHit);
-            Destructable destructable = other.GetComponent<Destructable>();
-
-            if (destructable != null)
+            if (destructable.health > 0)
             {
-                destructable.Health -= _damage;
-
+                Sparks();
+                destructable.health -= _damage;
             }
 
         }
