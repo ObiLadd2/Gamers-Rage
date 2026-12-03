@@ -38,6 +38,7 @@ public class Player : MonoBehaviour
     public KeyCode sprintKey = KeyCode.LeftShift;
     public KeyCode crouchKey = KeyCode.LeftControl;
     public KeyCode MaskKey = KeyCode.E;
+    public KeyCode attack = KeyCode.Mouse0;
 
     [Header("Ground Check")]
     public float playerHeight;
